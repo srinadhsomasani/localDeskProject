@@ -1,0 +1,35 @@
+package com.day16;
+
+import org.json.JSONObject;
+
+public class UpdateJson {
+
+	public static void main(String[] args) {
+		
+	String jsonPayload ="{[\r\n"
+			+ "  {\r\n"
+			+ "    \"id\": \"0001\",\r\n"
+			+ "    \"type\": \"donut\",\r\n"
+			+ "    \"name\": \"Cake\",\r\n"
+			+ "    \"ppu\": 0.55,\r\n"
+			+ "    \"available\": true\r\n"
+			+ "  },\r\n"
+			+ "  {\r\n"
+			+ "    \"id\": \"0002\",\r\n"
+			+ "    \"type\": \"crepe\",\r\n"
+			+ "    \"name\": \"French\",\r\n"
+			+ "    \"ppu\": 0.99,\r\n"
+			+ "    \"available\": false\r\n"
+			+ "  }\r\n"
+			+ "] }";
+	
+	JSONObject jsonObject = new JSONObject(jsonPayload);
+	
+
+	System.out.println(jsonObject.toString(2));
+	jsonObject.getJSONArray(jsonPayload);
+	
+
+	}
+
+}

@@ -1,0 +1,19 @@
+package com.yatra.automation;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.edge.EdgeDriver;
+
+public class YatraAutomationScript {
+	public static void main(String[] args) {
+		
+		//Launch  the browser
+		WebDriver wd = new ChromeDriver();
+		//step2: //load the page 
+		wd.get("https://www.yatra.com");
+		
+	//maximze the window
+		wd.manage().window().maximize();
+	}
+
+}

@@ -1,0 +1,26 @@
+package com.yatra.automation;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
+import org.openqa.selenium.edge.EdgeDriver;
+
+public class YatraAutomationScript2 {
+	public static void main(String[] args) {
+		//disable notifications in chrome browser like enable location allow/ block using chromeOptions
+		ChromeOptions chromeOptions = new ChromeOptions();
+		chromeOptions.addArguments("--disable-notifications");
+		
+		
+		
+		//Launch a chrome Browser
+		WebDriver wd = new ChromeDriver(chromeOptions);
+		
+		//get yatra website
+		wd.get("https://www.yatra.com");
+		
+		//maximize the window 
+		wd.manage().window().maximize();
+	}
+
+}

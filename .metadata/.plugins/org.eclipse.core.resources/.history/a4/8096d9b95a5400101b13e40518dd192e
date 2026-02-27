@@ -1,0 +1,34 @@
+package com.yatra.automation;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
+import org.openqa.selenium.edge.EdgeDriver;
+
+public class YatraAutomationScript {
+	public static void main(String[] args) {
+		//disable notification in chrome like allow/ block location
+		ChromeOptions chromeOptions = new ChromeOptions();
+		chromeOptions.addArguments("--disable-notifications");
+		
+		//Launch  the browser
+		WebDriver wd = new ChromeDriver(chromeOptions);
+		//step2: //load the page 
+		wd.get("https://www.yatra.com");
+		
+	//maximze the window
+		wd.manage().window().maximize();
+		
+		//Locators----> By
+		//Why dont you create a object of By (Because By class is an abstract class & static method we dont create objects for static methods
+		By departureDateButtonLocator =By.xpath("//div[@aria-label=\"Departure Date inputbox\"  and @role=\"button\"]");
+		WebElement departureDateButton = wd.findElement(departureDateButtonLocator);
+		
+		departureDateButton.click();
+		
+		
+	}
+
+}
